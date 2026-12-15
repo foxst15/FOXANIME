@@ -5,7 +5,7 @@
         <link>https://foxanime.top</link>
         <description>Kênh phân phối dữ liệu các tập phim mới nhất của hệ thống FOXANIME.</description>
         <language>vi-VN</language>
-        <lastBuildDate>Mon, 14 Dec 2026 11:01:24 +0000</lastBuildDate>
+        <lastBuildDate>Tue, 15 Dec 2026 08:33:25 +0000</lastBuildDate>
         <generator>FOXANIME Realtime RSS Generator</generator>
         <ns0:link href="https://foxanime.top/rss.xml" rel="self" type="application/rss+xml" />
         <item>
@@ -1276,6 +1276,15 @@
             <category>Comedy, Drama, Ecchi, School</category>
             <description>&lt;p&gt;&lt;img src="https://th.bing.com/th/id/R.2d7906adcc66a05d37da72fa732d8e4c?rik=erQVzUc0TayCnA&amp;pid=ImgRaw&amp;r=0" width="300" style="border-radius:8px;" alt="Trường Học Ngục Tù"/&gt;&lt;/p&gt;&lt;p&gt;Xem phim Trường Học Ngục Tù Vietsub HD trên FoxAnime.&lt;/p&gt;&lt;p&gt;👉 &lt;a href="https://foxanime.top/#movie/zfmfUfzLTk1pLqVQrMhp"&gt;Xem phim tại đây&lt;/a&gt;&lt;/p&gt;</description>
             <enclosure url="https://th.bing.com/th/id/R.2d7906adcc66a05d37da72fa732d8e4c?rik=erQVzUc0TayCnA&amp;pid=ImgRaw&amp;r=0" length="125000" type="image/jpeg" />
+        </item>
+        <item>
+            <title>[Tập 1] Pháp Sư Cường Hóa Bá Đạo Bị Trục Xuất Tận Hưởng Cuộc Sống Mới</title>
+            <link>https://foxanime.top/#movie/zpOnoJxdyn81lxFPxQFX</link>
+            <guid isPermaLink="false">foxanime-zpOnoJxdyn81lxFPxQFX-ep1</guid>
+            <pubDate>Mon, 14 Dec 2026 13:27:36 +0000</pubDate>
+            <category>Hành động, Phiêu lưu, Hoạt hình, Hài, Giả tưởng</category>
+            <description>&lt;p&gt;&lt;img src="https://img.nguonc.com/images/img-898f764f38a6ca9a7cce947922c3f4909055b715ad31e91c1db1390245185c38.png" width="300" style="border-radius:8px;" alt="Pháp Sư Cường Hóa Bá Đạo Bị Trục Xuất Tận Hưởng Cuộc Sống Mới"/&gt;&lt;/p&gt;&lt;p&gt;Xem phim Pháp Sư Cường Hóa Bá Đạo Bị Trục Xuất Tận Hưởng Cuộc Sống Mới Vietsub HD trên FoxAnime.&lt;/p&gt;&lt;p&gt;👉 &lt;a href="https://foxanime.top/#movie/zpOnoJxdyn81lxFPxQFX"&gt;Xem phim tại đây&lt;/a&gt;&lt;/p&gt;</description>
+            <enclosure url="https://img.nguonc.com/images/img-898f764f38a6ca9a7cce947922c3f4909055b715ad31e91c1db1390245185c38.png" length="125000" type="image/jpeg" />
         </item>
     </channel>
 </rss>
